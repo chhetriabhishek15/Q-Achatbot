@@ -300,7 +300,6 @@ ChromaDB stores embeddings persistently in the `./vector_db/` directory. The dat
 - Check your API quota and limits
 - Ensure you have internet connectivity
 
-## Development
 
 ### Code Standards
 
