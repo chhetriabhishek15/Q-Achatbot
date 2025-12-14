@@ -1,0 +1,21 @@
+crawling:
+  max_depth: 2
+  timeout: 30
+  max_pages: 100
+
+chunking:
+  chunk_size: 500
+  chunk_overlap: 50
+
+retrieval:
+  top_k: 5
+  similarity_threshold: 0.5  # Cosine similarity threshold (0.3-0.5 is reasonable for semantic search)
+
+llm:
+  model: gemini-2.5-flash
+  temperature: 0.7
+  max_tokens: 500
+
+embedding:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  cache_dir: ./model_cache

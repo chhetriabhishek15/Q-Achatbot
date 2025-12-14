@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+streamlit
+crawl4ai
+docling
+sentence-transformers
+transformers
+chromadb
+google-generativeai
+pydantic
+pydantic-settings
+python-dotenv
+pyyaml
+requests
+
